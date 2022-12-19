@@ -1,4 +1,3 @@
-## Installation
 * Download the [latest version](https://www.curseforge.com/minecraft/bukkit-plugins/autocommand/files/) of the plugin from Curseforge.
 * Place the downloaded .jar file in your `/plugins/` folder.
 * Restart your server. (This will create a `/AutoCommand/` folder inside of your plugins folder, in which a `config.yml` file will also be created)
